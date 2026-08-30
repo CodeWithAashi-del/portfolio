@@ -1,3 +1,1 @@
-function showMessage(){
-    alert("Welcome to Ashiyana's Portfolio!");
-}
+console.log("Portfolio Loaded Successfully");
