@@ -28,4 +28,6 @@ let letter = "";
         setTimeout(type,100);
     }
 
-})();
+})();function toggleMode() {
+    document.body.classList.toggle("light");
+}

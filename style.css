@@ -67,8 +67,19 @@ background:cyan;
 }
 
 .card{
-background:#1a1a1a;
-padding:20px;
-margin-top:20px;
-border-radius:10px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid rgba(255,255,255,0.2);
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+}
+.light{
+    background:white;
+    color:black;
 }
