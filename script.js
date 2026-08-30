@@ -9,9 +9,9 @@ let index = 0;
 let currentText = "";
 let letter = "";
 
-(function type(){
+function type() {
 
-    if(count === text.length){
+    if (count === text.length) {
         count = 0;
     }
 
@@ -20,14 +20,17 @@ let letter = "";
 
     document.getElementById("typing").textContent = letter;
 
-    if(letter.length === currentText.length){
+    if (letter.length === currentText.length) {
         count++;
         index = 0;
-        setTimeout(type,1000);
-    }else{
-        setTimeout(type,100);
+        setTimeout(type, 1000);
+    } else {
+        setTimeout(type, 100);
     }
+}
 
-})();function toggleMode() {
+type();
+
+function toggleMode() {
     document.body.classList.toggle("light");
 }
